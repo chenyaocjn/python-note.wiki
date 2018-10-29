@@ -39,7 +39,7 @@ Visual Studio 中Window32项目使用WinMain函数，而Win32控制台应用程�
     ws // 提取空白符
     endl // 插入换行符 并刷新流
     ends // 插入空字符
-    setprecision(int) // 设置浮点数的小数位数包括小数点
+    setprecision(int) // 设置浮点数的小数位数包括小数点,会四舍五入。
     setw(int) // 设置域宽
     cout<<setw(5)<<setprecision(5)<<3.1415;
 
