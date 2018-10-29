@@ -24,6 +24,10 @@ Visual Studio 中Window32项目使用WinMain函数，而Win32控制台应用程�
     int(z)  //C语言中显示转换
     (int)z  //C语言中显示转换
     static_cast<int>(z)  //C++中显示类型转换的表达  
+类型转换操作符有：
+
+    const_cast,dynamic_cast,reinterpret_cast,static_cast
+  
 
 
  
