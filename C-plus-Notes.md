@@ -41,7 +41,9 @@ Visual Studio 中Window32项目使用WinMain函数，而Win32控制台应用程�
     ends // 插入空字符
     setprecision(int) // 设置浮点数的小数位数包括小数点,会四舍五入。
     setw(int) // 设置域宽
-    cout<<setw(5)<<setprecision(5)<<3.1415;
+    cout<<setw(5)<<setprecision(5)<<3.1415;  
+无返回值的函数，函数名前面为void，不用写return语句，或者写成：return。形参的形式为：类型 形参名，形参在初始化时不分配内存空间，调用时再分配内存空间。  
+
 
 
   
