@@ -28,7 +28,36 @@ python的内置函数（Built-in functions）input函数返回的是字符串类
 结果为：
 
     \dhhdh\dhdhh    
+# 20181102
+生成随机数的模块：random  
+有函数randint()  
 
+    import random
+    a=random.randint(1,10) #返回一个1到10之间的整数  
+python3 的整型包括了长整型  
 
+True表示1，False表示0，可以进行运算，但实际不要这么做
 
+    >>True+True
+    2
+类型转化：浮点数转化为整数采用截断处理
 
+    # int(),float(),str() 
+    >>int(5.99)
+    5
+    >>int('520')
+    520
+python 可以用内置函数作为变量名，不会报错，但之后再用这个内置函数就不行了。  
+确定变量的类型函数：type() , isinstance()
+
+    >>isinstance(320,int)
+    True
+
+    // 为地板除法 取小于结果的最大整数
+    >>3.0//2
+    1.0
+    >>10//8
+    1
+    ** 为幂运算
+    >>3**2
+    9
