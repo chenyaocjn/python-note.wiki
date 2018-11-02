@@ -60,8 +60,22 @@ Visual Studio 中Window32项目使用WinMain函数，而Win32控制台应用程�
 constexpr ：常量表达式，其修饰的函数在其所有参数都是constexpr时，一定返回constexpr；函数体中必须有且仅有一条return语句。
 
     constexpr int get_size() { return 20; }
-    constexpr int foo = get_size();  //正确：foo是一个常量表达式
+    constexpr int foo = get_size();  //正确：foo是一个常量表达式  
 
+C++允许功能相近的函数在相同的作用域内以**相同函数名**声明，形成重载。(只是想用相同的函数名来操作)
+
+形参类型不同：
+
+    int add(int x,int y);
+    float add(float x,float y);  
+形参个数不同：
+
+    int add(int x,int y);
+    int add(int x,int y,int z);  
+重载函数的形参必须不同，个数不同或者类型不同  
+编译程序将根据实参和形参的类型及个数的最佳匹配来选择调用哪个函数  
+编译器不以形参名来区分；不以返回值来区分；不要将不同功能的函数声明为重载函数。  
+C++的系统函数的调用需要包含头文件。 
 
 
 
