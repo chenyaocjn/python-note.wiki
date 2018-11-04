@@ -67,3 +67,42 @@ python 可以用内置函数作为变量名，不会报错，但之后再用这�
     -9
     >>3**-2
     0.11111111 # 3**(-2) 
+# 20181104
+三元操作符
+
+    small=x if x<y else y;
+x<y成立时，将x赋给small，否则将y给small  
+断言 assert 关键字：  
+当这个关键字后边的条件为假的时候，程序会自动崩溃，并抛出AssertionError的异常。  例如：assert 3>4  
+可以用用这个关键字在程序中置入检查点，当需要确保程序中的某个条件一定为真时才能让程序正常工作，就可以使用这个关键字。  
+属于对象的函数称之为方法，用点作用域（.）来表示范围进行限制。
+列表对象的插入方法：
+
+    member=['ds','大家都觉得就','qwq']
+    member.append('jjfjf') //在末尾添加一个元素，且只能添加一个元素
+    member.extend(['sgdh','dhjdhjd']) //在末尾用一个列表扩展另一个列表 结果为['ds','大家都觉得就','qwq','sgdh','dhjdhjd']
+    member.insert(1,'kfkkf') //1为位置索引值，后面是添加的元素
+列表对象的删除方法：
+
+    member.remove('ds')
+    del member[1] //注意 del不是函数也不是方法 是语句
+    del member //删除整个列表
+    member.pop() //返回值是列表最后一个元素
+    member.pop(2) //2为想删除的元素索引，返回值为对应的元素
+列表分片：
+
+    member[1：3] //得到的是原列表的拷贝，原列表并不变
+    member[:3] //从0开始到2
+    member[2:] //2到最后
+    member[:] //列表的拷贝
+列表操作符：可以进行比较；+进行拼接，+的两边的对象类型要一致；*重复操作符；成员关系操作符 in，not in 注意这两个只能判断一层，不能对列表中列表元素进行判断，返回值是true or false。  
+
+列表的常用BIF们：  
+    
+    count
+    index
+    reverse
+    sort //默认从小到大排序
+    list.sort(reverse=True) //从大到小
+
+    
