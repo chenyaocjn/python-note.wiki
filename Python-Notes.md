@@ -130,6 +130,8 @@ x<y成立时，将x赋给small，否则将y给small
 注意格式化是**字符串**具有的方法，很重要。  
 字符串格式化符号：  
 
+[Google 首頁](http://www.google.com)
+
 
 
 
