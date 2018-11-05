@@ -138,14 +138,31 @@ x<y成立时，将x赋给small，否则将y给small
     def myfunction(name,word):
         print(name+'->'+word)
     myfunction(word="哈哈哈",name="陈瑶")  
-默认参数：函数中有些参数给了默认值，防止忘记给参数赋值的情况出现，导致错误  
+默认参数：函数中有些参数给了默认值，防止忘记给参数赋值的情况出现，导致错误。  
 收集参数：参数的个数未知,在参数前加*表示，print函数就是这样 print(*objects, sep=' ', end='\n', file=sys.stdout, flush=False)，可以打印很多参数。  
-python是只有函数没有过程的，即python中都是有返回值的， 没有写return语句的函数返回的是None  
+python是只有函数没有过程的，即python中都是有返回值的， 没有写return语句的函数返回的是None。  
 全局变量和局部变量：可以在函数内访问全局变量，但不要子啊函数内修改全局变量，因为在函数内修改全局变量，函数体内会创建一个和全局变量相同名字的局部变量，则原来的全局变量不是一个东西，无法修改原来的。用global对函数内的全局变量声明，就可以实现修改全局变量的功能。  
-内嵌函数：函数支持内部再定义函数，外函数内定义的内函数只能在外函数内调用  
-闭包：闭包的最大特点是可以将父函数的变量与内部函数绑定，并返回绑定变量后的函数（也即闭包），此时即便生成闭包的环境（父函数）已经释放，闭包仍然存在。  
+内嵌函数：函数支持内部再定义函数，外函数内定义的内函数只能在外函数内调用。  
+闭包：闭包的最大特点是可以将父函数的变量与内部函数绑定，并返回绑定变量后的函数（也即闭包），此时即便生成闭包的环境（父函数）已经释放，闭包仍然存在。在通过Python的语言介绍一下，一个闭包就是你调用了一个函数A，这个函数A返回了一个函数B给你。这个返回的函数B就叫做闭包。你在调用函数A的时候传递的参数就是自由变量。  
 
+    def func(name):
+        def innerfun(age):
+            print("name:",name,"age:",age)
+        return innerfun
 
+    bb=func("Chenyao")
+    bb(22)  #>>> name:Chenyao age:22
+lambda表达式：跟简洁地表达函数。
+
+    g=lambda x:2*x
+    g(10) # >>>20
+    f=lambda x,y:x+y
+    f(10,2) #>>>12
+filter 过滤器：filter(function or None, iterable)，有function时，返回函数值为true时对应的迭代器元素，无function时，直接返回迭代器中为true或1的值。  
+map 映射：map(func, *iterables)，一一返回迭代器中元素对应函数计算后的值。  
+
+    map(lambda x:x+2,[1,2])
+    list(map(lambda x:x+2,[1,2])) #>>>[3,4]
 
 
 
