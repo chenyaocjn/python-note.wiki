@@ -186,9 +186,49 @@ Create a new dictionary with keys from iterable and values set to value.
     # keys(), items(), values(), clear() 等等
 字典里的排序是随机的。  
 
-集合： 无映射关系的大括号表示的，里面的元素是唯一的，无序的，不支持索引。  
+集合： 无映射关系的大括号表示的，里面的元素是唯一的，无序的，不支持索引。Build an unordered collection of unique elements.  
+文件：文件打开后需要关闭。  
+模块：os，os.path ：文件 目录的操作
+pickle：将列表等用二进制存储。
+. 表示当前目录，.. 表示上一层目录。  
+异常：
 
+    try:
+        f=open('我为什么是个文件.txt')
+        print(f.read())
+        f.close()
+    except OSError as reason:  # OSError 为异常名 reason是表示异常原因的名称，可以自己取
+        print('文件出错啦T_T\n错误的原因是：'+str(reason))
+try语句一旦检测到异常，后面语句就会被跳过，直接到异常处理部分。  
+except OSError as reason: 也可以直接写成except：后面跟自己想写的出现异常的交互语句。  
+也可以跟多个类型的异常处理except OSError as reason: 多写几个就可以
+或者例如except (OSError,TypeError):  
+另外一方法：  
+try:
+    检测范围
+except Exception[as reason]:
+    出现Exception后的处理代码
+finally:
+    无论如何都会被执行的代码  
+自己引发一个异常：raise或raise OSError('出错啦')  
+else语句：
 
+    while():
+           if():
+                
+                break
+    else:
+
+    try:
+        
+    except:
+    
+    else:  
+
+with 语句：不用注意要关闭文件。  
+
+    with open('data.txt','w') as f 
+        下面语句注意缩进
 
 
 
