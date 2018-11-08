@@ -164,9 +164,29 @@ map 映射：map(func, *iterables)，一一返回迭代器中元素对应函数�
     map(lambda x:x+2,[1,2])
     list(map(lambda x:x+2,[1,2])) #>>>[3,4]
 
+# 20181108
+递归：python对递归的深度有默认设置，也可以自己设置递归的深度：
 
+    import sys
+    sys.setrecursionlimit(1000000)
+input():  Read a string from standard input.  The trailing newline is stripped.  
+int(input()): 将输入转化为整型。  
+字典或哈希：键，值 ，映射类型 大括号，一个键值组合称之为项。  
+ dict(mapping) -> new dictionary initialized from a mapping object's  (key, value) pairs
 
+    dict1=dict((('1','a'),('2','b'),('3','c')))
+    {'1': 'a', '2': 'b', '3': 'c'}
+    d2=dict(hahah='2',jajaj='4')
+    {'hahah': '2', 'jajaj': '4'}
+    d2=dict(kdkdk2='2',2dsss='4') # SyntaxError: invalid syntax
+    d2=dict('2'='2','2'='4') # SyntaxError: keyword can't be an expression  
+fromkeys(iterable, value=None, /)   
+Create a new dictionary with keys from iterable and values set to value.  
+字典的方法
+    # keys(), items(), values(), clear() 等等
+字典里的排序是随机的。  
 
+集合： 无映射关系的大括号表示的，里面的元素是唯一的，无序的，不支持索引。  
 
 
 
