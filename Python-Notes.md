@@ -258,3 +258,14 @@ object是所有类的基类。
 python中 type(1/2)为向下取整，整型。  
 0的0次幂为1。  
 
+构造和析构：__init__(self[,...])返回值为none；__new__(cls[,...])是生成一个类的实例化对象时首先被调用的，一般不怎么用，但当类的参数是不可改变的类型，比如字符串，则需要重写__new__方法；__del__(self)相当于析构器，只有当该类的所有实例都被删除了，才调用这个。  
+python中的int，float,等都是类对象，其魔法方法都可以进行重写。  
+
+    class Foo(object):
+        def __init__(self, name):
+            self.name = name
+        def __str__(self):
+            return 'Foo object (name: %s)' % self.name
+        __repr__ = __str__  
+xrange和range的区别：python3中没有xrange了，python2中xrange返回的不是列表，python3中的range也具有这个效果了。  
+slice类型：切片类型
