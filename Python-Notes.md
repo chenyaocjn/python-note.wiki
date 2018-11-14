@@ -268,4 +268,14 @@ python中的int，float,等都是类对象，其魔法方法都可以进行重�
             return 'Foo object (name: %s)' % self.name
         __repr__ = __str__  
 xrange和range的区别：python3中没有xrange了，python2中xrange返回的不是列表，python3中的range也具有这个效果了。  
-slice类型：切片类型
+slice类型：切片类型  
+
+# 20181114
+属性访问：__setattr__(self,name,value):  
+若self.name=value，则这个属性的赋值相当于每次都要调用__setattr__()，所以会导致递归，自己调用自己，所以最后程序会崩溃。解决方法是1.调用父类的相应的魔法方法super().__setattr__(name,value)，注意super的用法：
+
+    class C(B):
+       def meth(self, arg):
+           super().meth(arg)  
+2.用__dict__进行赋值：self.__dict__[name]=value  
+描述符：点运算访问则用到__get__,点运算加赋值则用到__set__,还有删除运算__delete__,实现这三者中的至少一个特殊方法的类即为描述符类。  
